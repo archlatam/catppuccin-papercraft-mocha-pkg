@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>preferences-desktop-notification-bell</title>
+  <defs><linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89b4fa"/><stop offset="1" stop-color="#74c7ec"/></linearGradient></defs>
+  <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
+    <path d="M21,19V20H3V19L5,17V11C5,7.9 7.03,5.17 10,4.29C10,4.19 10,4.1 10,4A2,2 0 0,1 12,2A2,2 0 0,1 14,4C14,4.1 14,4.19 14,4.29C16.97,5.17 19,7.9 19,11V17L21,19M14,21A2,2 0 0,1 12,23A2,2 0 0,1 10,21" fill="#11111b" transform="translate(102 106) scale(13.5)"/>
+    <path d="M21,19V20H3V19L5,17V11C5,7.9 7.03,5.17 10,4.29C10,4.19 10,4.1 10,4A2,2 0 0,1 12,2A2,2 0 0,1 14,4C14,4.1 14,4.19 14,4.29C16.97,5.17 19,7.9 19,11V17L21,19M14,21A2,2 0 0,1 12,23A2,2 0 0,1 10,21" fill="url(#main)" transform="translate(96 88) scale(13.5)"/>
+  </g>
+</svg>
