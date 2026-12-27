@@ -1,0 +1,44 @@
+_theme=Catppuccin-Papercraft-Mocha
+
+# Usuario que lanzó la instalación (sudo, yay o una tienda gráfica con pkexec)
+_user() {
+  if [[ -n $SUDO_USER && $SUDO_USER != root ]]; then
+    echo "$SUDO_USER"
+  elif [[ -n $PKEXEC_UID && $PKEXEC_UID != 0 ]]; then
+    id -nu "$PKEXEC_UID"
+  fi
+}
+
+post_install() {
+  local user home link
+  user=$(_user)
+  if [[ -z $user ]]; then
+    echo "==> Tema instalado en /usr/share/icons/$_theme"
+    return 0
+  fi
+  home=$(getent passwd "$user" | cut -d: -f6)
+  link="$home/.local/share/icons/$_theme"
+
+  # Se ejecuta como el usuario para que nada quede a nombre de root
+  runuser -u "$user" -- mkdir -p "$home/.local/share/icons"
+  if [[ -e $link && ! -L $link ]]; then
+    echo "==> Ya existe una copia manual en $link y tiene prioridad."
+    echo "    Bórrala para usar la versión del paquete."
+  else
+    runuser -u "$user" -- ln -sfn "/usr/share/icons/$_theme" "$link"
+  fi
+}
+
+post_upgrade() {
+  post_install
+}
+
+post_remove() {
+  local user home link
+  while IFS=: read -r user _ _ _ _ home _; do
+    link="$home/.local/share/icons/$_theme"
+    if [[ -L $link && $(readlink "$link") == "/usr/share/icons/$_theme" ]]; then
+      runuser -u "$user" -- rm -f "$link"
+    fi
+  done < <(getent passwd)
+}
