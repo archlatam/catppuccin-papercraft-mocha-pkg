@@ -12,7 +12,7 @@ _user() {
 post_install() {
   local user home link
   user=$(_user)
-  if [[ -z $user ]]; then
+  if [[ -z $user ]] || ! getent passwd "$user" >/dev/null; then
     echo "==> Tema instalado en /usr/share/icons/$_theme"
     return 0
   fi
