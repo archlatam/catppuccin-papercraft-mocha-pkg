@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>org.kde.krita</title>
-  <defs><linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89b4fa"/><stop offset="1" stop-color="#74c7ec"/></linearGradient></defs>
-  <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
-    <path d="M20.71,4.63L19.37,3.29C19,2.9 18.35,2.9 17.96,3.29L9,12.25L11.75,15L20.71,6.04C21.1,5.65 21.1,5 20.71,4.63M7,14A3,3 0 0,0 4,17C4,18.31 2.84,19 2,19C2.92,20.22 4.5,21 6,21A4,4 0 0,0 10,17A3,3 0 0,0 7,14Z" fill="#11111b" transform="translate(102 106) scale(13.5)"/>
-    <path d="M20.71,4.63L19.37,3.29C19,2.9 18.35,2.9 17.96,3.29L9,12.25L11.75,15L20.71,6.04C21.1,5.65 21.1,5 20.71,4.63M7,14A3,3 0 0,0 4,17C4,18.31 2.84,19 2,19C2.92,20.22 4.5,21 6,21A4,4 0 0,0 10,17A3,3 0 0,0 7,14Z" fill="url(#main)" transform="translate(96 88) scale(13.5)"/>
-  </g>
-</svg>

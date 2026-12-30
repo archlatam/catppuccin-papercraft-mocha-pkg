@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>kid3</title>
-  <defs><linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89b4fa"/><stop offset="1" stop-color="#74c7ec"/></linearGradient></defs>
-  <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
-    <path d="M12 3V13.55C11.41 13.21 10.73 13 10 13C7.79 13 6 14.79 6 17S7.79 21 10 21 14 19.21 14 17V7H18V3H12Z" fill="#11111b" transform="translate(102 106) scale(13.5)"/>
-    <path d="M12 3V13.55C11.41 13.21 10.73 13 10 13C7.79 13 6 14.79 6 17S7.79 21 10 21 14 19.21 14 17V7H18V3H12Z" fill="url(#main)" transform="translate(96 88) scale(13.5)"/>
-  </g>
-</svg>
