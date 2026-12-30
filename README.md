@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Catppuccin-Papercraft-Mocha/scalable/apps/start-here-kde-plasma.svg" width="128" alt="Logo">
+  <img src="assets/start-here-kde-plasma.svg" width="128" alt="Logo">
 </p>
 
 <h1 align="center">Catppuccin Papercraft Mocha</h1>
